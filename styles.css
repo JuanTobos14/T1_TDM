@@ -227,3 +227,29 @@ a {
         --card-size: 140px;
     }
 }
+
+.menu{
+    display: grid;
+    border-style: solid;
+    border-color: var(--black);
+    border-radius: 8px;
+    border-width: 1px;
+    padding: 10px;
+    width:fit-content;
+}
+
+.menu li{
+    color: var(--white);
+    text-decoration: ;
+}
+
+.menu a{display: grid;
+  color: var(--black);
+  justify-self: right;
+}
+
+.top{
+    font-weight: bold;
+    border-bottom: 1px;
+    border-color: var(--gray-silver);
+}
