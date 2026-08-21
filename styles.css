@@ -228,28 +228,65 @@ a {
     }
 }
 
-.menu{
-    display: grid;
-    border-style: solid;
-    border-color: var(--black);
-    border-radius: 8px;
-    border-width: 1px;
-    padding: 10px;
-    width:fit-content;
-}
 
-.menu li{
-    color: var(--white);
-    text-decoration: ;
-}
-
-.menu a{display: grid;
-  color: var(--black);
-  justify-self: right;
-}
-
-.top{
+/* Menú Escritorio*/
+.menu {
+    border: var(--black) 1px solid;
+    border-radius: 4px;
+    width: max-content;
+    text-align: right;
+    padding: 20px;
     font-weight: bold;
-    border-bottom: 1px;
-    border-color: var(--gray-silver);
+    font-size: var(--mg);
+}
+
+.menu a {
+    color: var(--black);
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0 0 0 4px;
+    margin: 0;
+}
+
+.menu li {
+    margin-bottom: 20px;
+    color: var(--black);
+}
+
+.menu > ul > li:last-child {
+    border-top: 1px solid var(--gray-silver);
+    padding-top: 20px;
+    margin-bottom: 0;
+    font-weight: normal;
+    font-size: var(--sm);
+}
+
+/* Menú Teléfono */
+.menu.mobile {
+    border: none;
+    text-align: left;
+    width: auto;
+}
+
+.menu.mobile > ul > li:last-child {
+    border: 0;
+    padding: 0;
+    font-weight: bold;
+    font-size: var(--md);
+}
+
+.menu.mobile ul:nth-child(2) {
+    border-top: 1px solid var(--gray-silver);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.menu.mobile ul:nth-child(2) li:nth-last-child(-n+2) a {
+    font-size: var(--sm);
+}
+
+.menu.mobile ul:nth-child(2) li:nth-child(3) a {
+    color: var(--gray-silver);
 }
